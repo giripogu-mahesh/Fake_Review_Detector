@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fake Review Detector</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="logo-container">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="logo-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      </div>
+      <h1>Review Sentinel</h1>
+      <p>AI-Powered Fake Review Detection</p>
+    </header>
+
+    <main>
+      <button id="checkReviews" class="btn-primary">
+        <span class="btn-text">Scan Page for Fake Reviews</span>
+        <div class="spinner hidden"></div>
+      </button>
+
+      <div id="status" class="status-box hidden">
+        <p id="statusText">Scanning complete. Reviews categorized below.</p>
+        
+        <div class="legend">
+          <div class="legend-item">
+            <span class="dot genuine"></span>
+            <span>Genuine</span>
+          </div>
+          <div class="legend-item">
+            <span class="dot fake"></span>
+            <span>Suspicious</span>
+          </div>
+        </div>
+      </div>
+    </main>
+    
+    <footer>
+      <p>Powered by LightGBM FastAPI</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

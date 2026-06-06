@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Large dataset files (optional to exclude, uncomment if you want to keep them off GitHub)
+# fake_review_dataset.csv
+# fake_review_dataset_fixed.csv

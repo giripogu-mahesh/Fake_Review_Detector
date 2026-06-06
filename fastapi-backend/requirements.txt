@@ -1,0 +1,10 @@
+FastAPI
+uvicorn
+lightgbm
+pydantic
+scikit-learn
+numpy
+pandas
+joblib
+textblob
+scipy
